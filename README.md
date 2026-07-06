@@ -1,4 +1,4 @@
-Test assignment for Python Engineer position.
+Travel API with Art Institute API integration 
 
 Tech Stack
 - FastAPI
